@@ -41,9 +41,12 @@ For the custom model, you define the requests (intents) and the words (sample ut
    * **Default language**: You can add additional languages to the skill later.
 5. Click the **Custom** model.
 6. Click **Create skill**.
-7. Select **Start from scratch** to create a new blank skill, then click **Choose**.
 
 ![](https://github.com/AliRezaeian/alexa-skill-1/blob/master/images/createskill1.png?raw=true)
+
+7. Select **Start from scratch** to create a new blank skill, then click **Choose**.
+
+
 ![](https://github.com/AliRezaeian/alexa-skill-1/blob/master/images/createskill2.png?raw=true)
 
 You should now have a green checkmark next to the **Invocation Name**, which means you’ve successfully completed the first small step.
