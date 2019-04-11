@@ -43,7 +43,7 @@ For the custom model, you define the requests (intents) and the words (sample ut
 6. Click **Create skill**.
 7. Select **Start from scratch** to create a new blank skill, then click **Choose**.
 
-![](https://github.com/AliRezaeian/alexa-skill-1/blob/master/createskill1.png?raw=true)
+![](https://github.com/AliRezaeian/alexa-skill-1/blob/master/images/createskill1.png?raw=true)
 
 Start by going to [developer.amazon.com](http://developer.amazon.com/), sign-in, and click the Alexa tab, you should see this page:
 
