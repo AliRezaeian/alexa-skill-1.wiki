@@ -22,7 +22,29 @@ When signing up for AWS, choose the free Basic plan. Building, deploying and tes
 
 ## Building the Alexa Interaction Model
 
-In this section you will build the interaction model between you and Alexa. You will define your intents, such as show dog picture number 3, or show all dog pictures. You will also define the sentences (utterances) you can speak to Alexa to fulfill your intents.
+The requests the skill can handle (for example, plan a trip, get a fact, turn on a light, find and play video content).
+The words the user can say to invoke those requests:
+"Alexa, tell plan my trip I want to go to Seattle"
+"Alexa, ask cat facts for a fact"
+"Alexa, turn on the living room lights"
+"Alexa, play Manchester by the Sea"
+
+For the custom model, you define the requests (intents) and the words (sample utterances) yourself. Your code then determines how your skill handles each intent.
+
+## Create a New Skill
+
+1. Go to [developer.amazon.com/alexa](https://developer.amazon.com/alexa).
+2. Click **Your Alexa Consoles** and then click **Skills**. This opens the developer console and displays any skills you have already created.
+3. Click **Create Skill**.
+4. Enter the **Skill name** "MyAlexaSkill".
+   * **Skill name**: This is the name customers will see when you publish the skill. You can edit this name later on the Distribution page.
+   * **Default language**: You can add additional languages to the skill later.
+5. Click the **Custom** model.
+6. Click **Create skill**.
+7. Select **Start from scratch** to create a new blank skill, then click **Choose**.
+
+
+
 Start by going to [developer.amazon.com](http://developer.amazon.com/), sign-in, and click the Alexa tab, you should see this page:
 
 [Image]
