@@ -44,25 +44,8 @@ For the custom model, you define the requests (intents) and the words (sample ut
 7. Select **Start from scratch** to create a new blank skill, then click **Choose**.
 
 ![](https://github.com/AliRezaeian/alexa-skill-1/blob/master/images/createskill1.png?raw=true)
+![](https://github.com/AliRezaeian/alexa-skill-1/blob/master/images/createskill2.png?raw=true)
 
-Start by going to [developer.amazon.com](http://developer.amazon.com/), sign-in, and click the Alexa tab, you should see this page:
+You should now have a green checkmark next to the **Invocation Name**, which means you’ve successfully completed the first small step.
 
-[Image]
-
-On the Alexa Skills Kit tile, click the Get Started button, it should take you here:
-
-[Image]
-
-Click the Add a New Skill button to start setting up your Alexa skill:
-
-[Image]
-
-As you can see, I’ve already filled in the **Name** and the **Invocation Name** of the skill. The Invocation Name is what you use to start the skill when talking to Alexa. For instance: “Alexa, open dog pictures”.
-You can of course use other values, but these values will be used throughout the tutorial. Your skill won’t be made available to the public, this is only for testing on your device, so don’t overthink the names at this stage, you can always change them later.
-Fill in the name and the invocation name, leave the other settings as shown, and click the gray Save button to get to the next screen:
-
-[Image]
-
-You should now have a green checkmark next to the **Skill Information**, which means you’ve successfully completed the first small step. Hit the yellow **Next** button at the bottom of the page to go to the **Interaction Model**:
-
-[Image]
+![](https://github.com/AliRezaeian/alexa-skill-1/blob/master/images/createskill3.png?raw=true)
