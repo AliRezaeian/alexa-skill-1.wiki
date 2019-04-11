@@ -1,5 +1,3 @@
-# Alexa Skill
-
 ## Introduction:
 
 The goal is to talk to Alexa and have your database table (DynamoDB) update the field with what you told Alexa.
