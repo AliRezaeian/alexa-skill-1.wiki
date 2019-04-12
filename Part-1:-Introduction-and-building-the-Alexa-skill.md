@@ -93,3 +93,4 @@ Slots are defined with different types. The travelDate slot in the above example
 
 ![](https://github.com/AliRezaeian/alexa-skill-1/blob/master/images/createskill7.png?raw=true)
 
+Next [Part 2: Setting up the back end lambda function EditNew Page](https://github.com/AliRezaeian/alexa-skill-1/wiki/Part-2:---Setting-up-the-back-end-lambda-function)
