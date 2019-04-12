@@ -81,7 +81,7 @@ Once you have written a few utterances, note the words or phrases that represent
 
 ![](https://github.com/AliRezaeian/alexa-skill-1/blob/master/images/createskill6.png?raw=true)
 
-So for example is use say: "_Alexa, ask Plan My Trip i want to travel from seattle to portland next friday._"
+For example, if use say: "_Alexa, ask Plan My Trip i want to travel from seattle to portland next friday._"
 
 The Alexa service sends the Plan My Trip service a PlanMyTrip intent with the value "Seattle" in the fromCity slot, "Portland" in the toCity slot and the date for the next upcoming Friday travelDate slot. The service can then save this information and send back text to convert to speech.
 
