@@ -79,6 +79,8 @@ Once you have written a few utterances, note the words or phrases that represent
 
 8. Click **Save Model**
 
+9. Click **Build Model**.
+
 ![](https://github.com/AliRezaeian/alexa-skill-1/blob/master/images/createskill6.png?raw=true)
 
 For example, if user say: "_Alexa, ask Plan My Trip i want to travel from seattle to portland next friday._"
@@ -86,3 +88,9 @@ For example, if user say: "_Alexa, ask Plan My Trip i want to travel from seattl
 The Alexa service sends the Plan My Trip service a PlanMyTrip intent with the value "Seattle" in the fromCity slot, "Portland" in the toCity slot and the date for the next upcoming Friday travelDate slot. The service can then save this information and send back text to convert to speech.
 
 Slots are defined with different types. The travelDate slot in the above example uses Amazon's built-in AMAZON.DATE type to convert words that indicate dates (such as "today" and "next friday") into a date format, while both fromCity and toCity use the built-in AMAZON.US_CITY slot.
+
+10. Click **Build** menu, You should now have a green checkmark next to the steps 1, 2, and 3.
+
+![](https://github.com/AliRezaeian/alexa-skill-1/blob/master/images/createskill7.png?raw=true)
+
+
